@@ -6,12 +6,12 @@ This page contains all the API endpoints for Data API.
 
 Please get your Project APIKey and project code to use for this Data API.
 
-### Send Project Data
-
 Default Host: https://api.besc.online
 
+### Send Project Data
+
 ```
-Endpoint : /project/:projectCodeName
+Endpoint : /energysaving/project/:projectCodeName
 
 method: "POST",
 
@@ -60,4 +60,48 @@ The format of body:
 }
 ```
 
-### 
+### Get Project Data
+
+```
+Endpoint : /energysaving/project/:projectCodeName
+
+method: "GET",
+
+headers:
+{
+     'apikey': keyPair.apiKey
+}
+
+Accepted Query Params: {
+    offset: <int>,
+    limit: <int>,
+    start_date: <int seconds>,
+    end_date: <int seconds>
+}
+```
+
+### Get Project Baseline
+
+```
+Endpoint : /energysaving/project/:projectCodeName/baseline
+
+method: "GET",
+
+headers:
+{
+     'apikey': keyPair.apiKey
+}
+```
+
+### Get Project Formulas
+
+```
+Endpoint : /energysaving/project/:projectCodeName/formulas
+
+method: "GET",
+
+headers:
+{
+     'apikey': keyPair.apiKey
+}
+```
